@@ -752,3 +752,7 @@ Some of this is already started:
 The important idea is that each feature can be introduced as another
 small step. The finished system is built from the same simple concepts
 introduced in the first few Python programs.
+
+## License
+
+BSD 2-Clause. See [`LICENSE`](LICENSE).
