@@ -12,6 +12,10 @@ local web page.
 The emphasis is on keeping each step small enough that the kids can
 understand what changed and why.
 
+When a camera comes home, the jobs that follow (copying its card to the
+NAS, checking the copy, wiping the card, logging the battery and running
+MegaDetector) are written up step by step in [`SKILLS.md`](SKILLS.md).
+
 ## Project progression
 
 The Python examples are intentionally split into separate scripts so
