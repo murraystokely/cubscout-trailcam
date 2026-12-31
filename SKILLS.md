@@ -33,6 +33,9 @@ file through the `trailcam-card-intake` skill in `.claude/skills/`.
 - **Clocks lie.** A Pi without network keeps a stale clock, so day folders
   can be wrong. Sidecars from step 8 onward carry `boot` (changes every
   power-up) and `uptime_s` (can't be wrong); trust those over `time`.
+- **A GPS camera writes its position into every photo** (EXIF) and sidecar
+  (`gps`), and logs it in `gps-*.csv`. From a private site, strip the EXIF
+  from any copy that leaves the archive.
 - **No passwordless sudo on the ThinkPad.** One `pkexec` prompt for a whole
   job is fine; loops of `udisksctl`/`sudo` prompts are not.
 
