@@ -115,7 +115,7 @@ explains the method. In short:
 - **Power-on:** from the card's journal, the `Initial clock synchronization
   to <time>` line minus its time-since-boot:
   ```bash
-  J=$(ls -d /media/murray/rootfs/var/log/journal/*/)
+  J=$(ls -dt /media/murray/rootfs/var/log/journal/*/ | head -1)   # newest: a card can hold several
   journalctl --directory=$J --list-boots
   journalctl --directory=$J -b 0 -o short-monotonic | grep 'Initial clock'
   ```
@@ -150,6 +150,10 @@ Places are in `ai/sites.csv`; which camera was where is in
   what the view is. Look at a few frames to check.
   If the clock was stale, set `true_start`. Pre-deployment bench or test
   boots (a few minutes at home) get **no** row.
+- **A boot can start with setup frames** (wildlifecam14's first 423 at
+  `monterey-ranch` were a porch roof and a hand). The row covers the whole
+  boot, so say in `evidence` which frame is the first real one, and leave
+  the earlier ones out of the handoff's `frames.csv`.
 - `camera_model` is e.g. `"Raspberry Pi Zero 2 W, Camera Module 3"`. Mark
   `baited` 1 if food was put out.
 
